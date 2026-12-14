@@ -1,0 +1,25 @@
+# 受版权保护的书籍与本地资料（切勿提交到公开仓库）
+*.pdf
+*.epub
+*.mobi
+*.azw3
+*.djvu
+books/
+
+# 本地 Agent/IDE 同步副本（GitHub 上以 skills/ 为唯一数据源）
+.agents/
+.cursor/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

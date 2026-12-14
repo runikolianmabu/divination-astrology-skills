@@ -1,0 +1,7 @@
+# 统一仓库文本文件为 LF，避免跨平台协作产生整文件 diff
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
